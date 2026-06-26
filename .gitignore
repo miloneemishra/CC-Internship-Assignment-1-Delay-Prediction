@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+
+# Data files
+*.xlsx
+*.csv
+
+# PowerPoint
+*.pptx
+
+# OS
+.DS_Store
+Thumbs.db
